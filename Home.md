@@ -1,1 +1,2 @@
-![](http://photos1.meetupstatic.com/photos/event/3/3/b/600_433320827.jpeg)Welcome to the 2015comform wiki!
+![](http://i.imgur.com/U0Cw7Aq.jpg)
+Welcome to the 2015comform wiki!
